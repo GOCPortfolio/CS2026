@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>I.B &amp; GOGO | #29thDecember2026</title>
+<meta name="description" content="You are invited to celebrate our union in marriage.">
+<meta name="theme-color" content="#3E2415">
+<link rel="canonical" href="https://gocportfolio.github.io/CS2026/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="I.B &amp; GOGO">
+<meta property="og:title" content="I.B &amp; GOGO | #29thDecember2026">
+<meta property="og:description" content="You are invited to celebrate our union in marriage.">
+<meta property="og:url" content="https://gocportfolio.github.io/CS2026/">
+<meta property="og:image" content="https://gocportfolio.github.io/CS2026/assets/og-image-2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A sealed cream envelope with a gold wax seal and the words You Are Invited">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="I.B &amp; GOGO | #29thDecember2026">
+<meta name="twitter:description" content="You are invited to celebrate our union in marriage.">
+<meta name="twitter:image" content="https://gocportfolio.github.io/CS2026/assets/og-image-2.jpg">
+
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+<link rel="preload" as="image" href="assets/hero-1.webp" type="image/webp">
+<link rel="preload" as="image" href="assets/envelope-card.webp" type="image/webp">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home" class="intro-lock">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<noscript>
+  <div class="noscript">
+    <h1>I.B &amp; GOGO</h1>
+    <p>You are invited to celebrate our union in marriage.</p>
+    <p>Tuesday, 29th December 2026 &middot; 10:00 AM &middot; Orlu, Imo State</p>
+    <p>RSVP: <a href="tel:+2348103182979">08103182979</a></p>
+  </div>
+</noscript>
+
+<button id="muteBtn" class="mute-btn" type="button" aria-label="Mute music" aria-pressed="false" hidden>
+  <svg class="ic-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  <svg class="ic-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M16 9l6 6M22 9l-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+</button>
+
+<!-- ========== ENVELOPE INTRO ========== -->
+<div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="Wedding invitation envelope">
+  <p class="intro-top">THE TRADITIONAL WEDDING OF</p>
+  <h2 class="intro-names gold-text"><span data-cfg="couple.heroBride"></span> &amp; <span data-cfg="couple.heroGroom"></span></h2>
+  <p class="intro-guest" id="introGuest" hidden></p>
+  <div class="env" id="env">
+    <div class="env-back"></div>
+    <div class="env-card" id="envCard"><img src="assets/envelope-card.webp" width="820" height="957" alt="I.B and GOGO embracing"></div>
+    <div class="env-front">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100L50 56L100 100M0 0L50 56L100 0" fill="none" stroke="#C8A04A" stroke-width="1.2" vector-effect="non-scaling-stroke"/></svg>
+      <p class="env-invited">YOU ARE INVITED</p>
+    </div>
+    <div class="env-flap" id="envFlap">
+      <div class="flap-face flap-front"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L50 100L100 0" fill="none" stroke="#C8A04A" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></div>
+      <div class="flap-face flap-back"></div>
+    </div>
+    <img class="env-roses" id="envRoses" src="assets/roses.webp" width="520" height="506" alt="" aria-hidden="true">
+    <button id="sealBtn" class="seal" type="button" aria-label="Open the invitation">
+      <span class="seal-ribbons" aria-hidden="true"></span>
+      <span class="seal-half l"><span class="seal-in"><b data-cfg="couple.seal"></b><i>2026</i></span></span>
+      <span class="seal-half r"><span class="seal-in"><b data-cfg="couple.seal"></b><i>2026</i></span></span>
+    </button>
+    <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+  </div>
+  <p class="intro-hint" id="introHint">Tap the seal to open</p>
+  <button id="skipBtn" class="skip-btn" type="button">Skip</button>
+</div>
+
+<!-- ========== MAIN ========== -->
+<main id="main" tabindex="-1">
+
+  <header class="hero" id="hero">
+    <div class="slider" id="slider" aria-roledescription="carousel" aria-label="Photos of the couple">
+      <div class="slide active"><img src="assets/hero-1.webp" width="898" height="1122" fetchpriority="high" alt="I.B and GOGO in a tender studio embrace"></div>
+      <div class="slide"><img src="assets/hero-2.webp" width="900" height="1125" loading="lazy" alt="I.B and GOGO standing together in a flower garden"></div>
+      <div class="slide"><img src="assets/hero-3.webp" width="900" height="1125" loading="lazy" alt="GOGO kissing I.B's cheek while she laughs, surrounded by white roses"></div>
+      <div class="slide"><img src="assets/hero-4.webp" width="900" height="1125" loading="lazy" alt="I.B showing her ring as the couple kiss"></div>
+      <div class="slider-dots" id="sliderDots" aria-hidden="true"></div>
+    </div>
+    <div class="hero-body">
+      <p class="hero-hash" data-cfg="couple.hashtag"></p>
+      <p class="hero-tag script" data-cfg="couple.tagline"></p>
+      <h1 class="hero-names">
+        <span class="script gold-text" data-cfg="couple.heroBride"></span>
+        <span class="amp">&amp;</span>
+        <span class="script gold-text" data-cfg="couple.heroGroom"></span>
+      </h1>
+      <p class="hero-date" data-cfg="event.dateLong"></p>
+      <p class="hero-city" data-cfg="event.city"></p>
+      <a class="scroll-cue" href="#card" aria-label="Scroll to the invitation"><span></span></a>
+    </div>
+  </header>
+
+  <section class="sec sec-paper" id="card" aria-labelledby="cardTitle">
+    <article class="paper card">
+      <img class="floral f-tl" data-src="assets/roses.webp" alt="" aria-hidden="true" width="520" height="506">
+      <img class="floral f-br" data-src="assets/roses.webp" alt="" aria-hidden="true" width="520" height="506">
+      <img class="logo" src="assets/rings.webp" width="420" height="312" alt="Two gold wedding rings with white roses" loading="lazy">
+      <p class="hash gold-text-dark" data-cfg="couple.hashtag"></p>
+      <p class="tagline script gold-text-dark" data-cfg="couple.tagline"></p>
+      <p class="dear" id="cardGuest" hidden></p>
+      <h2 id="cardTitle" class="eyebrow">Traditional Marriage Ceremony</h2>
+      <p class="blessing">With the consent and blessings of both families</p>
+
+      <div class="person">
+        <p class="title" data-cfg="bride.title"></p>
+        <p class="given" data-cfg="bride.given"></p>
+        <p class="surname script gold-text-dark" data-cfg="bride.surname"></p>
+        <p class="parents" data-cfg="bride.parents"></p>
+      </div>
+      <div class="amp-div" aria-hidden="true"><img src="assets/swash.svg" alt="" width="220" height="24"><span class="script gold-text-dark">&amp;</span></div>
+      <div class="person">
+        <p class="title" data-cfg="groom.title"></p>
+        <p class="given" data-cfg="groom.given"></p>
+        <p class="surname script gold-text-dark" data-cfg="groom.surname"></p>
+        <p class="parents" data-cfg="groom.parents"></p>
+      </div>
+
+      <p class="joyful">Joyfully invite you to celebrate our union in marriage on</p>
+      <p class="big-date gold-text-dark" data-cfg="event.dayName"></p>
+      <p class="big-date2" data-cfg="event.dateMid"></p>
+      <p class="big-time" data-cfg="event.timeText"></p>
+      <p class="card-venue" data-cfg="venue.cardLine"></p>
+
+      <h3 class="eyebrow small">Colours of the Day</h3>
+      <ul class="swatches" id="swatches" aria-label="Colours of the day"></ul>
+    </article>
+  </section>
+
+  <section class="sec sec-dark" id="countdown" aria-labelledby="cdTitle">
+    <h2 id="cdTitle" class="sec-title">Counting down to our day</h2>
+    <div class="cd" id="cd" role="timer" aria-live="off">
+      <div><b id="cdD">0</b><span>Days</span></div>
+      <div><b id="cdH">0</b><span>Hours</span></div>
+      <div><b id="cdM">0</b><span>Minutes</span></div>
+      <div><b id="cdS">0</b><span>Seconds</span></div>
+    </div>
+    <p class="married script gold-text" id="married" hidden>We are married!</p>
+    <div class="btn-row">
+      <a class="btn" id="gcalBtn" target="_blank" rel="noopener">Add to Google Calendar</a>
+      <button class="btn btn-ghost" id="icsBtn" type="button">Apple / Outlook Calendar</button>
+    </div>
+  </section>
+
+  <section class="sec sec-paper" id="venue" aria-labelledby="venTitle">
+    <h2 id="venTitle" class="sec-title dark">The Venue</h2>
+    <div class="venues" id="venues"></div>
+  </section>
+
+  <section class="sec sec-dark" id="toastSec" aria-labelledby="toastTitle">
+    <h2 id="toastTitle" class="script gold-text big">A Toast to Love</h2>
+    <div class="toast-lines" id="toastLines"></div>
+  </section>
+
+  <section class="sec sec-paper" id="rsvp" aria-labelledby="rsvpTitle">
+    <h2 id="rsvpTitle" class="sec-title dark">RSVP</h2>
+    <p class="lead">Kindly let us know if you will be joining us. Those who accept receive a personal QR entry pass.</p>
+    <div class="paper rsvp-card">
+      <form id="rsvpForm" novalidate>
+        <div class="field"><label for="rName">Full name</label>
+          <input id="rName" name="name" type="text" autocomplete="name" required aria-describedby="rNameErr">
+          <p class="err" id="rNameErr" role="alert"></p></div>
+        <div class="field"><label for="rPhone">Phone number</label>
+          <input id="rPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="rPhoneErr">
+          <p class="err" id="rPhoneErr" role="alert"></p></div>
+        <fieldset class="field" aria-describedby="rAttErr">
+          <legend>Will you attend?</legend>
+          <label class="radio"><input type="radio" name="attending" value="yes"><span>Joyfully accept</span></label>
+          <label class="radio"><input type="radio" name="attending" value="no"><span>Regretfully decline</span></label>
+          <p class="err" id="rAttErr" role="alert"></p>
+        </fieldset>
+        <div class="field" id="guestsField"><label for="rGuests">Number of guests (including you)</label>
+          <select id="rGuests" name="guests" aria-describedby="rGuestsErr"></select>
+          <p class="err" id="rGuestsErr" role="alert"></p></div>
+        <div class="field"><label for="rMsg">Message for the couple <span class="opt">(optional)</span></label>
+          <textarea id="rMsg" name="message" rows="3"></textarea></div>
+        <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn btn-solid" id="rSubmit" type="submit">Send RSVP</button>
+        <p class="form-note" id="rNote" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="rsvp-done" id="rsvpDone" hidden aria-live="polite">
+        <svg class="check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M14 27l8 8 16-17" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3 id="doneTitle"></h3>
+        <p id="doneText"></p>
+        <div class="pass" id="pass" hidden>
+          <p class="pass-label">Your entry pass</p>
+          <canvas id="qrCanvas" width="280" height="280" role="img" aria-label="Your personal QR entry pass"></canvas>
+          <p class="pass-code" id="passCode"></p>
+          <p class="pass-info" id="passInfo"></p>
+          <div class="btn-row">
+            <button class="btn btn-solid" id="passDl" type="button">Download my pass</button>
+          </div>
+          <p class="pass-tip">Please save this pass to your phone (or take a screenshot). You will show it at the entrance on the day.</p>
+        </div>
+      </div>
+    </div>
+    <p class="saved-pass" id="savedPass" hidden><button class="link-btn" id="savedPassBtn" type="button">View my saved entry pass</button></p>
+    <div class="btn-row">
+      <a class="btn" id="waRsvp" target="_blank" rel="noopener">RSVP on WhatsApp</a>
+      <a class="btn btn-ghost" id="callRsvp">Call to RSVP</a>
+    </div>
+  </section>
+
+  <section class="sec sec-dark" id="gifts" aria-labelledby="giftTitle">
+    <h2 id="giftTitle" class="sec-title">Gifts</h2>
+    <p class="lead light" data-cfg="gifts.message"></p>
+    <div class="bank">
+      <p class="bank-name" data-cfg="gifts.bank"></p>
+      <p class="bank-num" id="acctNum" data-cfg="gifts.number"></p>
+      <p class="bank-acct" data-cfg="gifts.name"></p>
+      <button class="btn btn-solid" id="copyBtn" type="button">Copy account number</button>
+    </div>
+  </section>
+
+  <section class="sec sec-paper" id="faq" aria-labelledby="faqTitle">
+    <h2 id="faqTitle" class="sec-title dark">Good to Know</h2>
+    <div class="faq" id="faqList"></div>
+  </section>
+
+  <section class="sec sec-dark" id="vendors" aria-labelledby="vTitle">
+    <h2 id="vTitle" class="sec-title">Vendors</h2>
+    <ul class="vendors" id="vendorList"></ul>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <img class="badge" src="assets/rings.webp" width="420" height="312" alt="" loading="lazy">
+  <p class="hero-hash" data-cfg="couple.hashtag"></p>
+  <p class="script f-tag" data-cfg="couple.tagline"></p>
+  <div class="arch"><img data-src="assets/footer.webp" width="560" height="700" alt="I.B and GOGO on a golden beach at sunset"></div>
+  <p class="thanks" data-cfg="footer.thanks"></p>
+  <button class="btn btn-solid" id="shareBtn" type="button">Share on WhatsApp</button>
+  <p class="f-names script gold-text"><span data-cfg="couple.heroBride"></span> &amp; <span data-cfg="couple.heroGroom"></span></p>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="script.js" defer></script>
+</body>
+</html>

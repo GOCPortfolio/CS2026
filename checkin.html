@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Guest check-in | I.B &amp; GOGO</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="styles.css">
+<style>
+ body{background:var(--main) url(assets/damask.svg);background-size:150px;min-height:100vh;color:#fff;padding:24px 18px 60px;font-size:19px}
+ .ck{max-width:480px;margin:0 auto;text-align:center}
+ .ck h1{font-family:var(--f-head);font-weight:400;letter-spacing:.18em;font-size:1.3rem;color:var(--accent-2);text-transform:uppercase}
+ .ck input{width:100%;min-height:50px;margin:6px 0 14px;padding:12px 14px;border-radius:8px;border:1.5px solid var(--accent);background:#fff;color:var(--ink);font:inherit;font-size:1.15rem;text-align:center;letter-spacing:.1em}
+ .ck label{display:block;font-family:var(--f-ui);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--peach-soft);text-align:left}
+ .res{margin:22px 0;padding:24px 16px;border-radius:12px;font-size:1.3rem}
+ .res b{display:block;font-family:var(--f-head);font-size:1.5rem;letter-spacing:.1em;margin-bottom:6px}
+ .res.ok{background:#1f6b3a}.res.warn{background:#9a6a10}.res.bad{background:#8e2a20}
+ video{width:100%;border-radius:10px;margin-top:10px;background:#000}
+</style>
+</head>
+<body data-page="checkin">
+<div class="ck">
+  <h1>Guest check-in</h1>
+  <label for="key">Staff passcode</label>
+  <input id="key" type="password" autocomplete="off">
+  <label for="code">Pass code</label>
+  <input id="code" type="text" autocapitalize="characters" autocomplete="off" placeholder="CS26-XXXX-XXXX">
+  <div class="btn-row" style="margin-top:0">
+    <button class="btn btn-solid" id="verify" type="button">Verify</button>
+    <button class="btn" id="scan" type="button">Scan with camera</button>
+  </div>
+  <video id="video" playsinline muted hidden></video>
+  <div id="result" role="status" aria-live="polite"></div>
+</div>
+<script src="script.js" defer></script>
+<script src="checkin.js" defer></script>
+</body>
+</html>
