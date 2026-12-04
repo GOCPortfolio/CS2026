@@ -49,25 +49,23 @@
 
 <!-- ========== ENVELOPE INTRO ========== -->
 <div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="Wedding invitation envelope">
-  <p class="intro-top">THE TRADITIONAL WEDDING OF</p>
-  <h2 class="intro-names gold-text"><span data-cfg="couple.heroBride"></span> &amp; <span data-cfg="couple.heroGroom"></span></h2>
   <p class="intro-guest" id="introGuest" hidden></p>
   <div class="env" id="env">
     <div class="env-back"></div>
     <div class="env-card" id="envCard"><img src="assets/envelope-card.webp" width="820" height="957" alt="I.B and GOGO embracing"></div>
     <div class="env-front">
-      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100L50 56L100 100M0 0L50 56L100 0" fill="none" stroke="#C8A04A" stroke-width="1.2" vector-effect="non-scaling-stroke"/></svg>
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="p-dark" d="M0 0L50 56L0 100Z"/><path class="p-dark" d="M100 0L50 56L100 100Z"/><path class="p-light" d="M0 100L50 56L100 100Z"/></svg>
       <p class="env-invited">YOU ARE INVITED</p>
     </div>
     <div class="env-flap" id="envFlap">
-      <div class="flap-face flap-front"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L50 100L100 0" fill="none" stroke="#C8A04A" stroke-width="1.6" vector-effect="non-scaling-stroke"/></svg></div>
+      <div class="flap-face flap-front"></div>
       <div class="flap-face flap-back"></div>
     </div>
     <img class="env-roses" id="envRoses" src="assets/roses.webp" width="520" height="506" alt="" aria-hidden="true">
     <button id="sealBtn" class="seal" type="button" aria-label="Open the invitation">
       <span class="seal-ribbons" aria-hidden="true"></span>
-      <span class="seal-half l"><span class="seal-in"><b data-cfg="couple.seal"></b><i>2026</i></span></span>
-      <span class="seal-half r"><span class="seal-in"><b data-cfg="couple.seal"></b><i>2026</i></span></span>
+      <span class="seal-half l"><span class="seal-disc"><span class="seal-in"><b data-cfg="couple.seal"></b></span></span></span>
+      <span class="seal-half r"><span class="seal-disc"><span class="seal-in"><b data-cfg="couple.seal"></b></span></span></span>
     </button>
     <div class="sparkles" id="sparkles" aria-hidden="true"></div>
   </div>
@@ -89,6 +87,7 @@
     <div class="hero-body">
       <p class="hero-hash" data-cfg="couple.hashtag"></p>
       <p class="hero-tag script" data-cfg="couple.tagline"></p>
+      <p class="hero-kicker">The Traditional Marriage of</p>
       <h1 class="hero-names">
         <span class="script gold-text" data-cfg="couple.heroBride"></span>
         <span class="amp">&amp;</span>
@@ -104,6 +103,8 @@
     <article class="paper card">
       <img class="floral f-tl" data-src="assets/roses.webp" alt="" aria-hidden="true" width="520" height="506">
       <img class="floral f-br" data-src="assets/roses.webp" alt="" aria-hidden="true" width="520" height="506">
+      <img class="cult c-tr" data-src="assets/gourd.webp" alt="" aria-hidden="true" width="229" height="420">
+      <img class="cult c-bl" data-src="assets/beaded.webp" alt="" aria-hidden="true" width="331" height="330">
       <img class="logo" src="assets/rings.webp" width="420" height="312" alt="Two gold wedding rings with white roses" loading="lazy">
       <p class="hash gold-text-dark" data-cfg="couple.hashtag"></p>
       <p class="tagline script gold-text-dark" data-cfg="couple.tagline"></p>
@@ -154,6 +155,18 @@
   <section class="sec sec-paper" id="venue" aria-labelledby="venTitle">
     <h2 id="venTitle" class="sec-title dark">The Venue</h2>
     <div class="venues" id="venues"></div>
+  </section>
+
+  <section class="sec sec-heritage" id="heritage" aria-labelledby="herTitle">
+    <h2 id="herTitle" class="sec-title dark">Rooted in Our Heritage</h2>
+    <p class="lead">A day of tradition, family and music, as our forefathers celebrated.</p>
+    <div class="heritage" aria-hidden="true">
+      <img data-src="assets/gourd.webp" alt="" width="229" height="420">
+      <img data-src="assets/drums.webp" alt="" width="220" height="420">
+      <img data-src="assets/djembe.webp" alt="" width="276" height="380">
+      <img data-src="assets/beaded.webp" alt="" width="331" height="330">
+    </div>
+    <div class="ground"></div>
   </section>
 
   <section class="sec sec-dark" id="toastSec" aria-labelledby="toastTitle">

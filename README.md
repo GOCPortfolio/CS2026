@@ -16,6 +16,10 @@ Open `script.js`. Everything is inside `const CONFIG = { ... }` at the top. Line
 - Seal letters (`couple.seal`, currently CS), colours (`colours`), colours of the page (top of `styles.css`).
 - Story section is switched off (no story was supplied) and there is no gallery or reception.
 
+## 2b. Envelope colours and cultural items
+- Envelope colours are the three `--env-*` lines at the top of `styles.css` (brown now; green version is written in the comment next to them).
+- Cultural items are in `assets/` (`gourd.webp`, `drums.webp`, `djembe.webp`, `beaded.webp`). They appear on the invitation card corners and in the "Rooted in Our Heritage" section. Use only photos you have the right to use.
+
 ## 3. Photos
 - Hero slider: `assets/hero-1.webp` to `hero-4.webp` (4:5 portrait, about 900px wide). Replace a file with the same name to change it.
 - Photo that slides out of the envelope: `assets/envelope-card.webp` (6:7 crop, about 820px).
