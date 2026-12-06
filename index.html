@@ -79,9 +79,9 @@
   <header class="hero" id="hero">
     <div class="slider" id="slider" aria-roledescription="carousel" aria-label="Photos of the couple">
       <div class="slide active"><img src="assets/hero-1.webp" width="898" height="1122" fetchpriority="high" alt="I.B and GOGO in a tender studio embrace"></div>
-      <div class="slide"><img src="assets/hero-2.webp" width="900" height="1125" loading="lazy" alt="I.B and GOGO standing together in a flower garden"></div>
-      <div class="slide"><img src="assets/hero-3.webp" width="900" height="1125" loading="lazy" alt="GOGO kissing I.B's cheek while she laughs, surrounded by white roses"></div>
-      <div class="slide"><img src="assets/hero-4.webp" width="900" height="1125" loading="lazy" alt="I.B showing her ring as the couple kiss"></div>
+      <div class="slide"><img src="assets/hero-2.webp" width="900" height="1125" loading="lazy" alt="I.B and GOGO in traditional red attire with coral beads"></div>
+      <div class="slide"><img src="assets/hero-3.webp" width="900" height="1125" loading="lazy" alt="I.B and GOGO in royal blue traditional attire"></div>
+      <div class="slide"><img src="assets/hero-4.webp" width="900" height="1125" loading="lazy" alt="I.B in emerald green and GOGO in a black tuxedo"></div>
       <div class="slider-dots" id="sliderDots" aria-hidden="true"></div>
     </div>
     <div class="hero-body">
@@ -169,6 +169,11 @@
     <div class="ground"></div>
   </section>
 
+  <section class="sec sec-paper sec-gallery" id="gallery" aria-labelledby="galTitle">
+    <h2 id="galTitle" class="sec-title dark">Our Moments</h2>
+    <div class="gallery" id="galleryGrid"></div>
+  </section>
+
   <section class="sec sec-dark" id="toastSec" aria-labelledby="toastTitle">
     <h2 id="toastTitle" class="script gold-text big">A Toast to Love</h2>
     <div class="toast-lines" id="toastLines"></div>
@@ -251,11 +256,19 @@
   <img class="badge" src="assets/rings.webp" width="420" height="312" alt="" loading="lazy">
   <p class="hero-hash" data-cfg="couple.hashtag"></p>
   <p class="script f-tag" data-cfg="couple.tagline"></p>
-  <div class="arch"><img data-src="assets/footer.webp" width="560" height="700" alt="I.B and GOGO on a golden beach at sunset"></div>
+  <div class="arch"><img data-src="assets/footer.webp" width="560" height="700" alt="I.B and GOGO in royal blue on the beach"></div>
   <p class="thanks" data-cfg="footer.thanks"></p>
   <button class="btn btn-solid" id="shareBtn" type="button">Share on WhatsApp</button>
   <p class="f-names script gold-text"><span data-cfg="couple.heroBride"></span> &amp; <span data-cfg="couple.heroGroom"></span></p>
 </footer>
+
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb-close" id="lbClose" type="button" aria-label="Close photo">&times;</button>
+  <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous photo">&#8249;</button>
+  <img id="lbImg" alt="">
+  <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next photo">&#8250;</button>
+  <p class="lb-count" id="lbCount" aria-live="polite"></p>
+</div>
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="script.js" defer></script>

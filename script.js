@@ -29,9 +29,9 @@ const CONFIG = {
     cardLine: "Okoro Onyebuchukwu Compound, Orlu L.G.A, Imo State"
   },
   colours: [
-    { name: "White", hex: "#FFFFFF" }, { name: "Cream", hex: "#F6ECDD" },
-    { name: "Brown", hex: "#7A4A2B" }, { name: "Peach", hex: "#F2C4A0" },
-    { name: "Soft Peach", hex: "#F9DCC4" }
+    { name: "Cream", hex: "#F6ECDD" },
+    { name: "Brown", hex: "#7A4A2B" },
+    { name: "Peach", hex: "#F2C4A0" }
   ],
   toast: [
     "To love that found its way home,",
@@ -56,11 +56,19 @@ const CONFIG = {
   },
   vendors: [
     ["Make-up Artist", "I.B Beauty Lounge"],
-    ["Bride's Outfit Designer", "Red"],
-    ["Groom's Outfit Designer", "Off White"],
+    ["Bride's Outfit Designer", "Love Morris"],
+    ["Groom's Outfit Designer", "Pastor Mike"],
     ["Website Design", "G.O.C | Brand Strategist × AI"]
   ],
   creator: { whatsappIntl: "2348027134537", whatsappText: "+2348027134537" },
+  gallery: [
+    { src: "assets/gallery-1.webp", alt: "I.B and GOGO in a tender studio embrace" },
+    { src: "assets/gallery-2.webp", alt: "I.B and GOGO in white, smiling together" },
+    { src: "assets/gallery-3.webp", alt: "I.B in a purple beaded gown" },
+    { src: "assets/gallery-4.webp", alt: "GOGO in a black embroidered tuxedo" },
+    { src: "assets/gallery-5.webp", alt: "I.B in coral beads and orange gele" },
+    { src: "assets/gallery-6.webp", alt: "I.B and GOGO in white, cheek to cheek" }
+  ],
   story: { enabled: false },     // story section is not used on this site
   footer: { thanks: "Thank you for being part of our story. We cannot wait to celebrate with you." },
   music: { src: "assets/music.mp3", volume: 0.6 },
@@ -206,7 +214,7 @@ function initSite() {
     const c = $("#cardGuest"); c.textContent = "Dear " + guestName + ",";c.hidden = false;
     $("#rName").value = guestName;
   }
-  buildSwatches(); buildVenue(); buildToast(); buildFaq(); buildVendors(); buildContacts(); buildCalendar();
+  buildSwatches(); buildVenue(); buildToast(); buildFaq(); buildVendors(); buildGallery(); buildContacts(); buildCalendar();
   initCountdown(); initRsvp(); initGifts(); initShare(); initSlider(); initMusicButton(); initReveal(); initLazyImages();
   initIntro();
 }
@@ -231,6 +239,36 @@ function buildToast() {
 function buildVendors() {
   const ul = $("#vendorList");
   CONFIG.vendors.forEach(([r, n]) => ul.appendChild(el("li", "reveal", `<small>${esc(r)}</small><span>${esc(n)}</span>`)));
+}
+function buildGallery() {
+  const grid = $("#galleryGrid"), items = CONFIG.gallery || [];
+  if (!grid || !items.length) { const sec = $("#gallery"); if (sec) sec.hidden = true; return; }
+  items.forEach((g, i) => {
+    const b = el("button", "g-item", `<img src="${esc(g.src)}" alt="${esc(g.alt)}" loading="lazy" decoding="async">`);
+    b.type = "button"; b.setAttribute("aria-label", "View photo " + (i + 1) + " of " + items.length + ": " + g.alt);
+    b.addEventListener("click", () => openLightbox(i, b));
+    grid.appendChild(b);
+  });
+  const lb = $("#lightbox"), img = $("#lbImg"), count = $("#lbCount");
+  let cur = 0, opener = null, x0 = null;
+  const show = n => { cur = (n + items.length) % items.length; img.src = items[cur].src; img.alt = items[cur].alt; count.textContent = (cur + 1) + " / " + items.length; };
+  function openLightbox(n, from) { opener = from; show(n); lb.hidden = false; document.documentElement.classList.add("lb-open"); $("#lbClose").focus(); }
+  const close = () => { lb.hidden = true; document.documentElement.classList.remove("lb-open"); img.removeAttribute("src"); if (opener) opener.focus(); };
+  $("#lbClose").addEventListener("click", close);
+  $("#lbPrev").addEventListener("click", () => show(cur - 1));
+  $("#lbNext").addEventListener("click", () => show(cur + 1));
+  lb.addEventListener("click", e => { if (e.target === lb) close(); });
+  document.addEventListener("keydown", e => {
+    if (lb.hidden) return;
+    if (e.key === "Escape") close();
+    else if (e.key === "ArrowLeft") show(cur - 1);
+    else if (e.key === "ArrowRight") show(cur + 1);
+    else if (e.key === "Tab") { const f = $$("#lightbox button"); const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); } }
+  });
+  lb.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); }, { passive: true });
 }
 function buildContacts() {
   const c = CONFIG.contact;
